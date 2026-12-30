@@ -1,0 +1,8 @@
+checks/
+.netlify/
+*.zip
+.env*
+*.key
+**/__pycache__/
+HANDOFF.md
+AGENTS.md
